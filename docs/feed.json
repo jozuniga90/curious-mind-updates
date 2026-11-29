@@ -1,55 +1,79 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T20:56:45Z",
+  "generated_at": "2026-11-29T21:19:31Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "44dd812133c98e",
-      "title": "Christmas market 'absolutely vital' for businesses",
+      "id": "5dbdf30e0c0986",
+      "title": "Why solo dining is a rising self-care trend",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "084cf0ac26b9ca",
-      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+      "id": "c25df519a7eb98",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-27",
-      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "4e174352078e43",
-      "title": "Being scammed is 'such a challenge to overcome'",
+      "id": "8d18e84e714c95",
+      "title": "Independent shops pin hopes on Christmas events",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "b76bc7fc352282",
-      "title": "Butcher blames costs for closure after 127 years",
+      "id": "21777efac7c510",
+      "title": "How to cut the cost of Christmas, from dinners to days out",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "77ed0ea9783dbc",
-      "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
+      "id": "56b9dc6fdc2429",
+      "title": "What do people think of Translink's off-peak discount ending?",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-26",
-      "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5c53d90fda3e7a",
-      "title": "BBC Inside Science",
+      "id": "9ca69284c1b4a3",
+      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-11-26",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "a30b59d48efbc3",
+      "title": "Blue Planet III shows thriving bluefin tuna",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "971bd90a819924",
+      "title": "The stone that helped Darwin study earthworms",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ba4b048866b0a8",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-11-28",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "9f74dc15fd75ee",
@@ -60,28 +84,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e977f372b81bc6",
-      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "72e3ec17706aa6",
-      "title": "First hippo born at safari park in more than 40 years",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "8d7a2ee4c2e1bf",
-      "title": "Tribute to farmer who 'saved rare cattle breed'",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss"
+      "id": "38aea96b870662",
+      "title": "Why Spain's election is so important",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3953d8b93f75f4",
@@ -92,20 +100,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "c5e1d62c580318",
-      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+      "id": "47c5ecbc05f07e",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-11-27",
-      "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "7642d2da0cab33",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

@@ -1,87 +1,103 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T21:19:31Z",
+  "generated_at": "2026-12-01T03:54:37Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "5dbdf30e0c0986",
-      "title": "Why solo dining is a rising self-care trend",
+      "id": "d1cd9fef6aafa9",
+      "title": "US issues rare warning over risks of doing business in China",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-01",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "c25df519a7eb98",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "id": "5c32b6e94fa682",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "8d18e84e714c95",
-      "title": "Independent shops pin hopes on Christmas events",
+      "id": "7597a6bf36f05f",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-01",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "21777efac7c510",
-      "title": "How to cut the cost of Christmas, from dinners to days out",
+      "id": "90af51f5a65f98",
+      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "56b9dc6fdc2429",
-      "title": "What do people think of Translink's off-peak discount ending?",
+      "id": "18b616802817d0",
+      "title": "East Midlands Railway to enter public ownership in May",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "be51ef5dcbfe70",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-01",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "9ca69284c1b4a3",
-      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+      "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-11-29",
+      "published": "2026-11-30",
       "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a30b59d48efbc3",
-      "title": "Blue Planet III shows thriving bluefin tuna",
-      "source": "BBC News · Science",
+      "id": "b38afe7441a142",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "source": "MIT News",
       "topic": "science",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-30",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
     },
     {
-      "id": "971bd90a819924",
-      "title": "The stone that helped Darwin study earthworms",
+      "id": "427efd95d4ebc3",
+      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ba4b048866b0a8",
-      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "id": "981ce62de5b8b7",
+      "title": "'Artificial light threatens bat populations'",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "9f74dc15fd75ee",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+      "id": "4fc12a77f8d14e",
+      "title": "What Spain's election means for Europe",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "df94b34a4f57cb",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-11-30",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "38aea96b870662",
@@ -90,22 +106,6 @@
       "topic": "world",
       "published": "2026-11-29",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "3953d8b93f75f4",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-11-28",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "47c5ecbc05f07e",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

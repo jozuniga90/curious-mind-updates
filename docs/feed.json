@@ -1,8 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T03:54:37Z",
+  "generated_at": "2026-12-02T11:50:16Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "c02d8c8775ef58",
+      "title": "How community supermarkets are a vital 'stop gap'",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "d1cd9fef6aafa9",
       "title": "US issues rare warning over risks of doing business in China",
@@ -12,76 +20,68 @@
       "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5c32b6e94fa682",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "id": "38241f8adddb75",
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "7597a6bf36f05f",
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "id": "3e405e1fa12376",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "90af51f5a65f98",
-      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+      "id": "f87c55ddab5bd8",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "18b616802817d0",
-      "title": "East Midlands Railway to enter public ownership in May",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "be51ef5dcbfe70",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "9ca69284c1b4a3",
-      "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "b38afe7441a142",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "id": "1fa1935d31dccb",
+      "title": "A new form of memory helps robots learn complex skills",
       "source": "MIT News",
       "topic": "science",
-      "published": "2026-11-30",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
+      "published": "2026-12-01",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
     },
     {
-      "id": "427efd95d4ebc3",
-      "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
-      "source": "BBC News · Science",
+      "id": "d0f3f10c2dd710",
+      "title": "New study improves error correction in quantum systems",
+      "source": "MIT News",
       "topic": "science",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-01",
+      "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
     },
     {
-      "id": "981ce62de5b8b7",
-      "title": "'Artificial light threatens bat populations'",
+      "id": "38aa8ae0c0ed62",
+      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "66b2848f958f90",
+      "title": "National Trust launches 'radical' river restoration",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "dfa3997d012487",
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4fc12a77f8d14e",
@@ -92,20 +92,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "df94b34a4f57cb",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "id": "92e15fd78c9c1c",
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "38aea96b870662",
-      "title": "Why Spain's election is so important",
+      "id": "8cf02b1adfb037",
+      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-11-29",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-02",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

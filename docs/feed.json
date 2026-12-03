@@ -1,47 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T11:50:16Z",
+  "generated_at": "2026-12-03T15:54:06Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "c02d8c8775ef58",
-      "title": "How community supermarkets are a vital 'stop gap'",
+      "id": "74482f51809718",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cqwy4vlzp7jgo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d1cd9fef6aafa9",
-      "title": "US issues rare warning over risks of doing business in China",
+      "id": "cb84d5e535558c",
+      "title": "'I'm on a low income - this economy's like a bin fire'",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-01",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "38241f8adddb75",
-      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "id": "9f4e7274d68520",
+      "title": "The risks of selling your gold in 'Wild West' market",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "3e405e1fa12376",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "id": "4ec42bf8940b46",
+      "title": "Free Christmas Day lunch for those facing hardship",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f87c55ddab5bd8",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "id": "af55a975da928b",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
       "source": "BBC News · Business",
       "topic": "business",
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ede2cc708968d0",
+      "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+      "source": "MIT News",
+      "topic": "science",
       "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+      "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202"
     },
     {
       "id": "1fa1935d31dccb",
@@ -52,60 +60,52 @@
       "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
     },
     {
-      "id": "d0f3f10c2dd710",
-      "title": "New study improves error correction in quantum systems",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-01",
-      "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
-    },
-    {
-      "id": "38aa8ae0c0ed62",
-      "title": "'Gnarly' storm causes flash flooding and prompts rescues across southern California",
+      "id": "1e3afc64e0fd7f",
+      "title": "The project mapping out NI's coastlines for future generations",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "66b2848f958f90",
-      "title": "National Trust launches 'radical' river restoration",
+      "id": "95f6ff56eb4cd4",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "dfa3997d012487",
-      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "id": "762ae9c7c33de9",
+      "title": "Where to spot Geminid meteor shower in the West",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "4fc12a77f8d14e",
-      "title": "What Spain's election means for Europe",
+      "id": "66a82598908536",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-11-30",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "92e15fd78c9c1c",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "id": "8bc605da2301a0",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "8cf02b1adfb037",
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+      "id": "44550e8e1e6f24",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-02",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-03",
+      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

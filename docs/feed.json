@@ -1,8 +1,24 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T15:54:06Z",
+  "generated_at": "2026-12-04T21:29:59Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "4e61f0147b23a2",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "201b02b6042d53",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "74482f51809718",
       "title": "Electricity grid operator boss resigns as government backs fresh leadership",
@@ -12,100 +28,84 @@
       "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "cb84d5e535558c",
-      "title": "'I'm on a low income - this economy's like a bin fire'",
+      "id": "a41b47309b24b5",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "9f4e7274d68520",
-      "title": "The risks of selling your gold in 'Wild West' market",
+      "id": "d52d6df72888e1",
+      "title": "Race to find new home for town centre post office",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "4ec42bf8940b46",
-      "title": "Free Christmas Day lunch for those facing hardship",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "af55a975da928b",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "ede2cc708968d0",
-      "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-02",
-      "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202"
-    },
-    {
-      "id": "1fa1935d31dccb",
-      "title": "A new form of memory helps robots learn complex skills",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-01",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
-    },
-    {
-      "id": "1e3afc64e0fd7f",
-      "title": "The project mapping out NI's coastlines for future generations",
+      "id": "d25a232ecb57e2",
+      "title": "BBC Inside Science",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "95f6ff56eb4cd4",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "id": "7983912b8eb5ae",
+      "title": "Reform deputy calls for transparency after zoo award",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "762ae9c7c33de9",
-      "title": "Where to spot Geminid meteor shower in the West",
+      "id": "5edfae8738ebfa",
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "66a82598908536",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+      "id": "c6b5eb900de0c8",
+      "title": "Dolphin sightings off west coast of Scotland reach record levels",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "8bc605da2301a0",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+      "id": "46d0d0f8b122dc",
+      "title": "'I can't go home', Nepal flood survivor recalls",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "44550e8e1e6f24",
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "id": "9432b5d458c1ec",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "a0c200bd362fac",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "11e87ac1b360f3",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-04",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

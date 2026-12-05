@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T21:29:59Z",
+  "generated_at": "2026-12-05T21:18:31Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
@@ -20,28 +20,52 @@
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "74482f51809718",
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "id": "910fc832c43b39",
+      "title": "Community cafe tackles food poverty and isolation",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-03",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a41b47309b24b5",
-      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "id": "84d7be842fec80",
+      "title": "Thousands of toys on offer from £1 at charity sale",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d52d6df72888e1",
-      "title": "Race to find new home for town centre post office",
+      "id": "a0c200bd362fac",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e2a00f3cf3dbb8",
+      "title": "Wildlife charity launches winter bird appeal",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "56bb0e950f8f54",
+      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "941730565c2c28",
+      "title": "Volunteers plant hundreds of wildflowers for bees",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "d25a232ecb57e2",
@@ -60,52 +84,28 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5edfae8738ebfa",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "c6b5eb900de0c8",
-      "title": "Dolphin sightings off west coast of Scotland reach record levels",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "46d0d0f8b122dc",
-      "title": "'I can't go home', Nepal flood survivor recalls",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "9432b5d458c1ec",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "id": "b957c5cd42e58a",
+      "title": "US military executes Fort Hood attacker by firing squad",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a0c200bd362fac",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "id": "2e96244ecf1539",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "11e87ac1b360f3",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "id": "29736c0cc5db0e",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-04",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-05",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

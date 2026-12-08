@@ -1,8 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T21:19:18Z",
+  "generated_at": "2026-12-08T02:59:55Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "a993c7ac868331",
+      "title": "What does Bezos investment mean for Liverpool?",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-07",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "5a85df9b200eb1",
       "title": "Business secretary warns against laws to slow AI development",
@@ -12,76 +20,68 @@
       "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e1191c6b55f81d",
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "id": "24c743fc6882a7",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a18e9b2f984139",
-      "title": "Two British men freed after 18 years in Dubai prison",
+      "id": "881b34dbb26390",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ca9e2f32e64f9c",
-      "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "id": "ff1d22b157083b",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "6706288ddad515",
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+      "id": "c9af5d37111a40",
+      "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-07",
+      "url": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207"
     },
     {
-      "id": "856d54ac13081c",
-      "title": "Five celestial events to look out for this winter",
+      "id": "b9a2bc0e5e87ae",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-07",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+    },
+    {
+      "id": "fefe0b29d40761",
+      "title": "AI told the BBC how to build and detonate a bomb",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-07",
+      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "c936d047427187",
-      "title": "Meet the goats soft-launching Scottish-grown cashmere",
-      "source": "BBC News · Science",
+      "id": "c8ace5fc5cfd16",
+      "title": "Following the question",
+      "source": "MIT News",
       "topic": "science",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-07",
+      "url": "https://news.mit.edu/2026/following-the-question-ellen-roche-1207"
     },
     {
-      "id": "12de917f64e1ef",
-      "title": "Rare butterfly's future 'can't be taken for granted'",
-      "source": "BBC News · Science",
+      "id": "b60bfc62990d05",
+      "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+      "source": "MIT News",
       "topic": "science",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "6d47fb2250fb6e",
-      "title": "Cheetah cubs born as part of zoo breeding programme",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "21498ff22f6a02",
-      "title": "'An extraordinary year' for UK weather",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-07",
+      "url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207"
     },
     {
       "id": "a4810f2e19057d",
@@ -100,12 +100,12 @@
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bb4d5605ba5dc9",
-      "title": "Runner hurt in Colombia crash improving, say team",
+      "id": "493b00bdfd7865",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-07",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

@@ -1,8 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-08T02:59:55Z",
+  "generated_at": "2026-12-09T00:07:44Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "46a3e596920cde",
+      "title": "India to release bulk whisky held in trade tariff row",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "a993c7ac868331",
       "title": "What does Bezos investment mean for Liverpool?",
@@ -12,36 +20,28 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5a85df9b200eb1",
-      "title": "Business secretary warns against laws to slow AI development",
+      "id": "842ef9e7b689cf",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-09",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "24c743fc6882a7",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "id": "977a6aca51c186",
+      "title": "A resurgence for the soap that grows on trees",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-09",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "35bebc41092bb5",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-08",
-      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "881b34dbb26390",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-08",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "ff1d22b157083b",
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-08",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "c9af5d37111a40",
@@ -60,52 +60,52 @@
       "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
     },
     {
-      "id": "fefe0b29d40761",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-07",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "c8ace5fc5cfd16",
-      "title": "Following the question",
+      "id": "035f724d842464",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
       "source": "MIT News",
       "topic": "science",
-      "published": "2026-12-07",
-      "url": "https://news.mit.edu/2026/following-the-question-ellen-roche-1207"
+      "published": "2026-12-09",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
     },
     {
-      "id": "b60bfc62990d05",
-      "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+      "id": "9f57637b6721b7",
+      "title": "Bridging mining innovation and operations",
       "source": "MIT News",
       "topic": "science",
-      "published": "2026-12-07",
-      "url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207"
+      "published": "2026-12-08",
+      "url": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208"
     },
     {
-      "id": "a4810f2e19057d",
-      "title": "Gambian president wins third term in tight election",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+      "id": "c2958e2e2ca572",
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-08",
+      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"
     },
     {
-      "id": "d9d7ff00c41bd3",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "id": "3006b7137924af",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-06",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "493b00bdfd7865",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "id": "8e959b660b7ea5",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-07",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e613078a766525",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-08",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

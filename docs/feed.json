@@ -1,15 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T04:11:53Z",
+  "generated_at": "2026-12-11T06:38:13Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "46a3e596920cde",
-      "title": "India to release bulk whisky held in trade tariff row",
+      "id": "12667a7f88fae0",
+      "title": "Gatwick Airport announces £7bn investment",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-08",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-10",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "00268788e0ef91",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-10",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "5f73c6b047d92b",
@@ -28,20 +36,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "29b07a9029c8be",
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "id": "21319fd9f28c92",
+      "title": "What GWR renationalisation means for passengers",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "8daffbfec86192",
-      "title": "Can $34,000 buy you a decent job in China? This family thought so",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-09",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
+      "id": "177276e4041e5e",
+      "title": "BBC Inside Science",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-10",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "0ce642548d929f",
@@ -60,52 +68,44 @@
       "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
     },
     {
-      "id": "b172f35579cb44",
-      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "id": "16703625cb6539",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
       "source": "BBC News · Science",
       "topic": "science",
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "4657ca4199ae93",
+      "title": "MIT advances leadership at the intersection of energy innovation and public policy",
+      "source": "MIT News",
+      "topic": "science",
       "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+      "url": "https://news.mit.edu/2026/mit-advances-leadership-intersection-energy-innovation-public-policy-1210"
     },
     {
       "id": "be51487969c25b",
       "title": "Why this super El Niño is raising new questions about our changing climate",
-      "source": "BBC News · Science",
-      "topic": "science",
+      "source": "BBC News · World",
+      "topic": "world",
       "published": "2026-12-10",
       "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f2c9b733f7560e",
-      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-09",
-      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209"
-    },
-    {
-      "id": "9c48e4c91b4fcd",
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "id": "6834d99f252258",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f9e09f50a23d32",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "id": "649407d2a72314",
+      "title": "Africa's $10bn startup boom in question as firms close shop",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-09",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "dba091e26113d8",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-09",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

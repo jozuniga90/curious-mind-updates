@@ -1,8 +1,24 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T06:38:13Z",
+  "generated_at": "2026-12-12T06:34:57Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "0ce2ec645c041e",
+      "title": "UK economy stalls in October but overall growth robust",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "b3a33af49f63f0",
+      "title": "We are championing 'overlooked' independent businesses",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "12667a7f88fae0",
       "title": "Gatwick Airport announces £7bn investment",
@@ -20,28 +36,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5f73c6b047d92b",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "id": "d3d12ce9908fa3",
+      "title": "Ryanair reports data breach, affecting half a million passengers",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "099188dc1b6a77",
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-09",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "21319fd9f28c92",
-      "title": "What GWR renationalisation means for passengers",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "177276e4041e5e",
@@ -52,60 +52,60 @@
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "0ce642548d929f",
-      "title": "MIT Science Bowl High School Invitational sees highest number of teams yet",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-09",
-      "url": "https://news.mit.edu/2026/mit-science-bowl-high-school-invitational-sees-highest-number-teams-yet-1209"
-    },
-    {
-      "id": "eb622fad40b9b9",
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-09",
-      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
-    },
-    {
-      "id": "16703625cb6539",
-      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "id": "1edf4b97a90c20",
+      "title": "Rare bats get £260k home renovation to protect species",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "4657ca4199ae93",
-      "title": "MIT advances leadership at the intersection of energy innovation and public policy",
+      "id": "0f4d49e2b91dc4",
+      "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
       "source": "MIT News",
       "topic": "science",
-      "published": "2026-12-10",
-      "url": "https://news.mit.edu/2026/mit-advances-leadership-intersection-energy-innovation-public-policy-1210"
+      "published": "2026-12-11",
+      "url": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211"
     },
     {
-      "id": "be51487969c25b",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
+      "id": "26f8c6c2e68f7f",
+      "title": "From Earth, a new view of the universe",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-11",
+      "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211"
     },
     {
-      "id": "6834d99f252258",
-      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "id": "e9df9a9f1c7e4d",
+      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-11",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "d3851b98103ed3",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
       "source": "BBC News · World",
       "topic": "world",
       "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "649407d2a72314",
-      "title": "Africa's $10bn startup boom in question as firms close shop",
+      "id": "50366b7f7c561a",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ca87558896d427",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

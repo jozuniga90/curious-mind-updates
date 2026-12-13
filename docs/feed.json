@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T06:34:57Z",
+  "generated_at": "2026-12-13T05:14:51Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
@@ -20,28 +20,52 @@
       "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "12667a7f88fae0",
-      "title": "Gatwick Airport announces £7bn investment",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "00268788e0ef91",
-      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "id": "d3d12ce9908fa3",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-12",
       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "24408815bed2df",
+      "title": "Free kids' Christmas events at 'challenging time'",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "6fae83e9c0a102",
+      "title": "Food bank fears closure could lead to shoplifting",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "f0c222c9eb51bb",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "20675a58dca7e7",
+      "title": "Investigation after hundreds of fish found dead",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "1edf4b97a90c20",
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-12",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "177276e4041e5e",
@@ -52,36 +76,12 @@
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "1edf4b97a90c20",
-      "title": "Rare bats get £260k home renovation to protect species",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "id": "0f4d49e2b91dc4",
       "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
       "source": "MIT News",
       "topic": "science",
       "published": "2026-12-11",
       "url": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211"
-    },
-    {
-      "id": "26f8c6c2e68f7f",
-      "title": "From Earth, a new view of the universe",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-11",
-      "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211"
-    },
-    {
-      "id": "e9df9a9f1c7e4d",
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "d3851b98103ed3",
@@ -92,20 +92,20 @@
       "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "50366b7f7c561a",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "id": "3e5905856a4b1c",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ca87558896d427",
-      "title": "Senate passes funding bill to avert US government shutdown",
+      "id": "a5f13ae39835f6",
+      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

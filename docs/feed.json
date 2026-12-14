@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T05:14:51Z",
+  "generated_at": "2026-12-14T04:25:27Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
@@ -12,36 +12,60 @@
       "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "b3a33af49f63f0",
-      "title": "We are championing 'overlooked' independent businesses",
+      "id": "99128cf524f7a3",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d3d12ce9908fa3",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "id": "bd8766659b7bf4",
+      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "24408815bed2df",
-      "title": "Free kids' Christmas events at 'challenging time'",
+      "id": "354e588c3df788",
+      "title": "Should India's bank customers be worried about their money?",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "6fae83e9c0a102",
-      "title": "Food bank fears closure could lead to shoplifting",
+      "id": "ad7bcdffc01064",
+      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "4f3fc5fff94ab8",
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e9df9a9f1c7e4d",
+      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "2c5924d5c36d45",
+      "title": "Rare species of spider found in Wales for the first time",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-13",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "f0c222c9eb51bb",
@@ -60,52 +84,28 @@
       "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "1edf4b97a90c20",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "177276e4041e5e",
-      "title": "BBC Inside Science",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-10",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "0f4d49e2b91dc4",
-      "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-11",
-      "url": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211"
-    },
-    {
-      "id": "d3851b98103ed3",
-      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "id": "de743ea7f991ab",
+      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "3e5905856a4b1c",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "id": "d6174dd2933260",
+      "title": "Burnham will call out Putin if he joins G20 via video",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a5f13ae39835f6",
-      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "id": "25aad6f57aa5e4",
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-14",
+      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

@@ -1,111 +1,111 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T04:25:27Z",
+  "generated_at": "2026-12-15T10:50:23Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "0ce2ec645c041e",
-      "title": "UK economy stalls in October but overall growth robust",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-11",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "99128cf524f7a3",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "id": "fa60f9f4f9c1f1",
+      "title": "Trade wars, real wars and the economics of the G20",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "bd8766659b7bf4",
-      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "id": "633b798edbb1c9",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "4a816152430d77",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "2bb322f8e9f635",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "354e588c3df788",
-      "title": "Should India's bank customers be worried about their money?",
+      "id": "89003601e7c1e6",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ad7bcdffc01064",
-      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss"
+      "id": "6ec2d6343794f6",
+      "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-14",
+      "url": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214"
     },
     {
-      "id": "4f3fc5fff94ab8",
-      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "id": "4b90cdfbb20732",
+      "title": "First area opens in nature reserve expansion project",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "17819e6e73cc53",
+      "title": "Q&A: Coping with the end of life",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-15",
+      "url": "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215"
+    },
+    {
+      "id": "1e2817a59633b5",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e4f0ce110a4b15",
+      "title": "New environment minister appointed to tackle climate change challenge",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e9df9a9f1c7e4d",
-      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "2c5924d5c36d45",
-      "title": "Rare species of spider found in Wales for the first time",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "f0c222c9eb51bb",
-      "title": "Escaped tiger recaptured alive in India after a week on loose",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-13",
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "20675a58dca7e7",
-      "title": "Investigation after hundreds of fish found dead",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-12",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "de743ea7f991ab",
-      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+      "id": "ddaad4235b126f",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
       "source": "BBC News · World",
       "topic": "world",
       "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d6174dd2933260",
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "id": "d177aaf9f4383f",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "25aad6f57aa5e4",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "id": "04f749c4cfbb9f",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

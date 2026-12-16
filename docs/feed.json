@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T10:50:23Z",
+  "generated_at": "2026-12-16T06:35:22Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
@@ -10,6 +10,22 @@
       "topic": "business",
       "published": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "d2a0f8f878a5fa",
+      "title": "'December is our harvest' - the traders gearing up for their busiest time of year",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "2e984d99b61ad9",
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "633b798edbb1c9",
@@ -28,20 +44,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "2bb322f8e9f635",
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "89003601e7c1e6",
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "source": "BBC News · Business",
-      "topic": "business",
+      "id": "7717feae69ab52",
+      "title": "Using computational materials science to engineer higher-burnup fuels",
+      "source": "MIT News",
+      "topic": "science",
       "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215"
     },
     {
       "id": "6ec2d6343794f6",
@@ -52,36 +60,36 @@
       "url": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214"
     },
     {
-      "id": "4b90cdfbb20732",
-      "title": "First area opens in nature reserve expansion project",
+      "id": "660eb7ba47311e",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "17819e6e73cc53",
-      "title": "Q&A: Coping with the end of life",
+      "id": "941b738f3122ec",
+      "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
       "source": "MIT News",
       "topic": "science",
-      "published": "2026-12-15",
-      "url": "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215"
+      "published": "2026-12-16",
+      "url": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216"
     },
     {
-      "id": "1e2817a59633b5",
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "id": "a3e06395f55a44",
+      "title": "Europe votes to develop independent astronaut programme",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e4f0ce110a4b15",
-      "title": "New environment minister appointed to tackle climate change challenge",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
+      "id": "87fe5fc055bb88",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-15",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "ddaad4235b126f",
@@ -92,20 +100,12 @@
       "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d177aaf9f4383f",
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "id": "751a9a2c623a52",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "04f749c4cfbb9f",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

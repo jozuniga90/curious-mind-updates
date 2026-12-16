@@ -1,8 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T06:35:22Z",
+  "generated_at": "2026-12-16T21:46:19Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "d2a0f8f878a5fa",
+      "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "fa60f9f4f9c1f1",
       "title": "Trade wars, real wars and the economics of the G20",
@@ -10,14 +18,6 @@
       "topic": "business",
       "published": "2026-12-14",
       "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "d2a0f8f878a5fa",
-      "title": "'December is our harvest' - the traders gearing up for their busiest time of year",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-16",
-      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "2e984d99b61ad9",
@@ -44,6 +44,14 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "id": "b7f78c241f5bf1",
+      "title": "Galaxy discovery casts light on how stars form",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "7717feae69ab52",
       "title": "Using computational materials science to engineer higher-burnup fuels",
       "source": "MIT News",
@@ -52,12 +60,12 @@
       "url": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215"
     },
     {
-      "id": "6ec2d6343794f6",
-      "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
-      "source": "MIT News",
+      "id": "2462c72da4b7bc",
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-14",
-      "url": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214"
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "660eb7ba47311e",
@@ -76,36 +84,28 @@
       "url": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216"
     },
     {
-      "id": "a3e06395f55a44",
-      "title": "Europe votes to develop independent astronaut programme",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "87fe5fc055bb88",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-15",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "ddaad4235b126f",
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-14",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "751a9a2c623a52",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "id": "7c15e3ed501545",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
       "source": "BBC News · World",
       "topic": "world",
       "published": "2026-12-16",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "d933257d418bae",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "20f02d502c4823",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-16",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

@@ -1,47 +1,55 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T18:08:43Z",
+  "generated_at": "2026-12-19T17:39:43Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "d0ecc2c8f228fc",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "id": "aa4d445923e986",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ceeb92ba7d29ac",
-      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "id": "87861f3bfd83e6",
+      "title": "Is it still affordable to study in Bristol?",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-17",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e53cf84bf1adf7",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "id": "730bb5eb60bdd5",
+      "title": "Flat owners complain about 'unfair' service charges",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "cc38bf95f3a7e8",
+      "title": "What's your total Christmas present spend?",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "3fc0749a122bb7",
+      "title": "Gas bills to rise by £237 a year from January",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "877147b6948f2a",
-      "title": "Bee Network fares frozen for whole of 2027",
-      "source": "BBC News · Business",
-      "topic": "business",
+      "id": "62f3be1cf13194",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+      "source": "MIT News",
+      "topic": "science",
       "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "f237bb5b0ea7f0",
-      "title": "Free activities for families over Christmas",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
     },
     {
       "id": "74bd76d907156f",
@@ -68,44 +76,36 @@
       "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "29d11240b9113b",
-      "title": "The upside of defects — and lessons from 50 years at MIT",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-18",
-      "url": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218"
-    },
-    {
-      "id": "1ca92453e84336",
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "id": "a7de8fb3f0fdba",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "3367a3b49017c3",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "id": "d4d299a5fe2315",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "98b3216cadce4f",
-      "title": "German states back commission to assess possible ban on far-right AfD",
+      "id": "64173852d5ae61",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "52ba0b0cf9137c",
-      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "id": "9221ae2c3c768e",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-19",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

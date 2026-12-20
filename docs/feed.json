@@ -1,8 +1,40 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T17:39:43Z",
+  "generated_at": "2026-12-20T17:47:55Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "abe1efc0d9f714",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "f80bc866084ff2",
+      "title": "BBQ was used to heat home, fire service says",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e9c6f19d43f3c9",
+      "title": "The food banks relieving Christmas anxiety",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "bc50a72f23ca1c",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "aa4d445923e986",
       "title": "Late Christmas shopping surge 'essential' says retail association",
@@ -10,38 +42,6 @@
       "topic": "business",
       "published": "2026-12-19",
       "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "87861f3bfd83e6",
-      "title": "Is it still affordable to study in Bristol?",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "730bb5eb60bdd5",
-      "title": "Flat owners complain about 'unfair' service charges",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "cc38bf95f3a7e8",
-      "title": "What's your total Christmas present spend?",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "3fc0749a122bb7",
-      "title": "Gas bills to rise by £237 a year from January",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-18",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "62f3be1cf13194",
@@ -52,60 +52,60 @@
       "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
     },
     {
-      "id": "74bd76d907156f",
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-18",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
-    },
-    {
-      "id": "2f65a45962fd61",
-      "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-17",
-      "url": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217"
-    },
-    {
-      "id": "97507544ee099f",
-      "title": "BBC Inside Science",
+      "id": "d783b4025447af",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-17",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a7de8fb3f0fdba",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "id": "d3285a3a285733",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "fa1a8a4339e85b",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "e6bf2665b2c4a5",
+      "title": "Wales' longest drought in 20 years comes to an end",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d4d299a5fe2315",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "id": "7a999d1910d1af",
+      "title": "Serbia seeks international help to investigate factory explosion",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "64173852d5ae61",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "id": "231f0c25082d26",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "9221ae2c3c768e",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "id": "89a53e119fa4c3",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-19",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-20",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

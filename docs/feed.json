@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T19:55:45Z",
+  "generated_at": "2026-12-23T19:37:09Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
@@ -20,92 +20,92 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "8ae9760aafa5f6",
-      "title": "China and EU criticise US move to restrict AI chip exports",
+      "id": "868dde8898a2e3",
+      "title": "Christmas hamper scheme marks 15th anniversary",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "415280fbc8c553",
-      "title": "Roblox sued for 'empty promises' over child safety",
+      "id": "1c361bcaa3d0e8",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "926b3191861626",
-      "title": "UK government borrows less than expected in November",
+      "id": "ea0f3d647be2bc",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5e8480f72e4a03",
-      "title": "Severe storm to cause major holiday disruption in the US",
+      "id": "88635918003d7b",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-23",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
+    },
+    {
+      "id": "29db9554b965b8",
+      "title": "Mistletoe claims world record for its super-sized genome",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "45dcd58c20fa40",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "id": "69a10536a2b6ea",
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-23",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
+    },
+    {
+      "id": "3b8b12fe814b98",
+      "title": "Study may explain how the adult brain can learn new information quickly",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-23",
+      "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+    },
+    {
+      "id": "65de2e2eca19ea",
+      "title": "Severe weather threatens busy US holiday travel",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "92d590fe938d8a",
-      "title": "Christmas Eve supermoon to light up UK night sky",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "f211be909e4736",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "1961be6d196427",
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "dfd84b20bf95e9",
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "id": "5600293d04d4c9",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "415280fbc8c553",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "id": "2506ea03c00fa9",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "18b09a03e62099",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "id": "9498ada475d605",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

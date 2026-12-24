@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T19:37:09Z",
+  "generated_at": "2026-12-24T19:33:03Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "27c766ab67cc14",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "id": "22df9d878eef14",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "23b6d67c74e2bc",
-      "title": "US passes bill to ban prediction market bets on death and war",
+      "id": "8b29a8cb9400fb",
+      "title": "US and China agree to extend trade truce by six months",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-22",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "868dde8898a2e3",
-      "title": "Christmas hamper scheme marks 15th anniversary",
+      "id": "927b54d824e308",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "1c361bcaa3d0e8",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "id": "e27dca1367a778",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ea0f3d647be2bc",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "id": "d6aebc5c044464",
+      "title": "Council seeks to reassure people over bank details request",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "88635918003d7b",
@@ -60,52 +60,52 @@
       "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "69a10536a2b6ea",
-      "title": "Physicists use light to “see” an atom, without actually illuminating it",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-23",
-      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
-    },
-    {
-      "id": "3b8b12fe814b98",
-      "title": "Study may explain how the adult brain can learn new information quickly",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-23",
-      "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
-    },
-    {
-      "id": "65de2e2eca19ea",
-      "title": "Severe weather threatens busy US holiday travel",
+      "id": "854b1b48a24207",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5600293d04d4c9",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "id": "a5cd8b4c35bb85",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-24",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
     },
     {
-      "id": "2506ea03c00fa9",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+      "id": "dc82b79dca9f9b",
+      "title": "Surfacing the hidden architecture of synapses",
+      "source": "MIT News",
+      "topic": "science",
+      "published": "2026-12-24",
+      "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224"
     },
     {
-      "id": "9498ada475d605",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "id": "9032cdad9c8c5d",
+      "title": "Why talk of US military action against Cuba is growing",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "dda00d0cfad5eb",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "1e16c98ee57fbf",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-24",
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T19:33:03Z",
+  "generated_at": "2026-12-25T19:20:26Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
@@ -20,92 +20,92 @@
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "id": "66a4ceedbeca14",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "6e2c8887450823",
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "id": "927b54d824e308",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-24",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e27dca1367a778",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "d6aebc5c044464",
-      "title": "Council seeks to reassure people over bank details request",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "88635918003d7b",
-      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "source": "MIT News",
-      "topic": "science",
-      "published": "2026-12-23",
-      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
-    },
-    {
-      "id": "29db9554b965b8",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-23",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "854b1b48a24207",
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "id": "049f092bbbb068",
+      "title": "BBC Inside Science",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a5cd8b4c35bb85",
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "source": "MIT News",
+      "id": "1c664f2b5312d4",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-24",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "dc82b79dca9f9b",
-      "title": "Surfacing the hidden architecture of synapses",
-      "source": "MIT News",
+      "id": "0b003219b2cfd6",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-24",
-      "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224"
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "9032cdad9c8c5d",
-      "title": "Why talk of US military action against Cuba is growing",
+      "id": "0339a7afb41ad3",
+      "title": "How the West's new animal arrivals are settling in",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "63d119cc4b0c11",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "6e48c1f1e40fa6",
+      "title": "China warns of global economic chaos over US chip law",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "b95846e706c2f6",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
       "source": "BBC News · World",
       "topic": "world",
       "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "dda00d0cfad5eb",
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "id": "75e52bf72b46c7",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "1e16c98ee57fbf",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-25",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

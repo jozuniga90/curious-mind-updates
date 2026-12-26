@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T19:20:26Z",
+  "generated_at": "2026-12-26T18:08:05Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "22df9d878eef14",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "8b29a8cb9400fb",
-      "title": "US and China agree to extend trade truce by six months",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "66a4ceedbeca14",
-      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "id": "6e48c1f1e40fa6",
+      "title": "China warns of global economic chaos over US chip law",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-25",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "6e2c8887450823",
-      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "id": "fd50458b1af2b2",
+      "title": "Boxing Day sales off to steady start, early data suggests",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-25",
-      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-26",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "927b54d824e308",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "id": "14c547bd1305fe",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-24",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-26",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "af3ebdc7f40514",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-26",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "f4f18dcf72babb",
+      "title": "Are influencers changing the way we see car boot sales?",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-26",
+      "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "049f092bbbb068",
@@ -53,10 +53,10 @@
     },
     {
       "id": "1c664f2b5312d4",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "title": "US storm continues to disrupt holiday travel",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-25",
+      "published": "2026-12-26",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -84,14 +84,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "6e48c1f1e40fa6",
-      "title": "China warns of global economic chaos over US chip law",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-25",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "id": "b95846e706c2f6",
       "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
       "source": "BBC News · World",
@@ -100,12 +92,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "75e52bf72b46c7",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "id": "898bbb4544b9be",
+      "title": "Why are tensions high between the US and Cuba right now?",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-25",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-26",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "41a07f67097696",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-26",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

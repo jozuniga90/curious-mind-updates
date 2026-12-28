@@ -1,15 +1,31 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T18:29:17Z",
+  "generated_at": "2026-12-28T23:23:58Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "d57ee52324591a",
-      "title": "Historic Paris BHV department store closes after 170 years",
+      "id": "685e3d160f100d",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "6263e927d1d273",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "c324f4808337d4",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "100d83b27df883",
@@ -20,28 +36,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "5d0251d6d6cade",
-      "title": "Record rush to court before no-fault evictions ended",
+      "id": "d57ee52324591a",
+      "title": "Historic Paris BHV department store closes after 170 years",
       "source": "BBC News · Business",
       "topic": "business",
       "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d7b207f798dcdc",
-      "title": "The woman who went from bankruptcy to helping others with money woes",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "7adcd307a3a43f",
-      "title": "The parkour coach helping children find their courage",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
+      "id": "e36eba0260e551",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-28",
+      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "a6dba3b430e94e",
@@ -50,6 +58,14 @@
       "topic": "science",
       "published": "2026-12-27",
       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "9fd053d08154d1",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-27",
+      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "003845e95fe127",
@@ -68,20 +84,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "774cc7d0a85a2f",
-      "title": "New Manx scheme could pay landowners to help nature",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "69ae052cc3a0fc",
-      "title": "Beavers and their baby create new wetland habitat",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss"
+      "id": "3f73da3aab01eb",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "source": "BBC News · World",
+      "topic": "world",
+      "published": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "6df4c9ea2c0490",
@@ -92,20 +100,12 @@
       "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f47567dab1f974",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "id": "4b3bf4347b8fd6",
+      "title": "Why has the US struck Cuba and what do we know so far?",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "c6caf96f59b1a3",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source": "BBC News · World",
-      "topic": "world",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-28",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

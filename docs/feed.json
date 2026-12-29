@@ -1,8 +1,32 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T23:23:58Z",
+  "generated_at": "2026-12-29T20:48:16Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "696ad47df451b2",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "8d766cd4747543",
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "1264cc3b9b873d",
+      "title": "Cost of living increases debt concerns",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "685e3d160f100d",
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -20,68 +44,44 @@
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "c324f4808337d4",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-28",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      "id": "86c2683b514381",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "100d83b27df883",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+      "id": "998b0be08ccfdd",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "d57ee52324591a",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+      "id": "9f3e89c58ceda8",
+      "title": "Wildlife shelter to honour farmer",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "e36eba0260e551",
+      "id": "0a87f028391a95",
       "title": "'Fireball' meteor shower to end the year and start 2027",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-28",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "a6dba3b430e94e",
-      "title": "US northeast braces for another powerful winter storm",
+      "id": "2f209d5af18990",
+      "title": "Cushendun teenager joins project to save hometown coastline",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "9fd053d08154d1",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "003845e95fe127",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "8914d9820a3108",
-      "title": "The sky's the limit - what can you do with a school that cost £1?",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "3f73da3aab01eb",
@@ -92,19 +92,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "6df4c9ea2c0490",
-      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "id": "3451b9868d5dd8",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-27",
-      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-29",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "4b3bf4347b8fd6",
       "title": "Why has the US struck Cuba and what do we know so far?",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-28",
+      "published": "2026-12-29",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     }
   ]

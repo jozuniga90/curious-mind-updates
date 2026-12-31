@@ -1,87 +1,87 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T23:36:36Z",
+  "generated_at": "2026-12-31T20:33:34Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
     {
-      "id": "b8a6f79d53479c",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "id": "a1dfd0cc104b24",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "22fd0c9c006e0e",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "id": "d67f178c42aef0",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "ca8471ef906928",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "id": "2439b1307edcd9",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "988e54263f8329",
-      "title": "Young people have 'important part' in politics",
+      "id": "6cc16fc4487086",
+      "title": "Why has the US banned Chinese cars?",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "8d33de1e93dd8e",
-      "title": "India's biggest corporate feuds that went public in 2026",
+      "id": "b2b321e149bd31",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f7fa45b5fa6f0d",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "id": "27eaafbdd6469f",
+      "title": "BBC Inside Science",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "0218f56f5b7d9d",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "source": "BBC News · Science",
+      "topic": "science",
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "f07a8e33ca9e60",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-30",
+      "published": "2026-12-31",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "dafe3c7263f0a8",
-      "title": "Butterfly numbers booming in an 'unlikely spot'",
+      "id": "ada96f44d1c571",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "86c2683b514381",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "id": "60afe9b4a72e4c",
+      "title": "Wildcats breed in England for first time in a century",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "8541aed9bbc423",
-      "title": "New woodland on course for half a million trees",
-      "source": "BBC News · Science",
-      "topic": "science",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "227353d98591a2",
@@ -92,20 +92,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "7f8d4ffb3e6e1c",
-      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "id": "4ac98e53006750",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "4ac98e53006750",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "id": "11e47b53d3cb96",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "published": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
     }
   ]
 }

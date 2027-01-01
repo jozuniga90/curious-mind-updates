@@ -1,8 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T20:33:34Z",
+  "generated_at": "2027-01-01T20:52:54Z",
   "policy": "Publisher RSS titles, dates, source names, and links only; not independently verified or AI-written summaries.",
   "items": [
+    {
+      "id": "15372f75db4686",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "source": "BBC News · Business",
+      "topic": "business",
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": "a1dfd0cc104b24",
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
@@ -28,84 +36,76 @@
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "6cc16fc4487086",
-      "title": "Why has the US banned Chinese cars?",
+      "id": "cf38c42d9f5962",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "source": "BBC News · Business",
       "topic": "business",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "b2b321e149bd31",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "source": "BBC News · Business",
-      "topic": "business",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "id": "27eaafbdd6469f",
+      "id": "90cfdf426ae69f",
       "title": "BBC Inside Science",
       "source": "BBC News · Science",
       "topic": "science",
       "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "0218f56f5b7d9d",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "id": "19b5a6ab3344ee",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "f07a8e33ca9e60",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "id": "174385392d9621",
+      "title": "Kashmir avalanches kill at least 72 people",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "ada96f44d1c571",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "60afe9b4a72e4c",
-      "title": "Wildcats breed in England for first time in a century",
+      "id": "6dd555cc3a3017",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "source": "BBC News · Science",
       "topic": "science",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "227353d98591a2",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "id": "157a93b234be8f",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-30",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "4ac98e53006750",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "id": "4af59a20ddcbb3",
+      "title": "Truck explosion in New York City injures eight people",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "id": "11e47b53d3cb96",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "id": "0f1d1b94c6bded",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "source": "BBC News · World",
       "topic": "world",
-      "published": "2026-12-31",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+      "published": "2027-01-01",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
